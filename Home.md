@@ -9,7 +9,7 @@ We provide details of how we construct the bug database and GBGallery as follow:
 
 * 1.The subject bugs and details. [Failure_list](https://docs.google.com/spreadsheets/d/1bVIhoc6C4unyrLDZxD54yJaIwrcF1nJHg4wNxGPwj40/edit?usp=sharing)
 
-* 2.Bugs & Built-in oracles. 
+* 2.Bugs & Built-in oracles. [Bugs&Oracles](https://github.com/lizhuo-1994/gbgallery/wiki/Bugs-&-Oracles)
 
 * 3.State representations.
 
