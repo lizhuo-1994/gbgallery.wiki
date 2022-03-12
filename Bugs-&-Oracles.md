@@ -2,9 +2,9 @@
 File name: gbgallery\FeverBasketball\FB_game_testing\game\server\handler\oracle.py
 
     * ## bug_0 When the player boxout under the basket for the rebound, the one who gets the rebound will be in white color
-*     if action != 'Boxout' and  my_last_action == 'Boxout' and ball_state == 'OWNED':
-*         if 'bug_0' not in bug_list:
-*             bug_list.append('bug_0')
+     if action != 'Boxout' and  my_last_action == 'Boxout' and ball_state == 'OWNED':
+        if 'bug_0' not in bug_list:
+             bug_list.append('bug_0')
 
 *     ## bug_1 After taking a few fakeshots, the ball will be automatically shotted out.
 *     if action == 'Fake_Shoot' and  my_last_action == 'Fake_Shoot' and ball_state != 'OWNED':
