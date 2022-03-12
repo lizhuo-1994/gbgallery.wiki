@@ -1,4 +1,3 @@
-Welcome to the GBGallery wiki!
 
 The download link of GBGallery is : [GBGallery.zip](https://drive.google.com/file/d/13gyC_xxQcZmNi_jxebTBEfhCwIIJgtXl/view?usp=sharing)
 
