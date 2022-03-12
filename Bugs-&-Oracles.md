@@ -111,3 +111,12 @@ File name: gbgallery\FeverBasketball\FB_game_testing\game\server\handler\oracle.
     if is_defensed(my_pos,my_opp_pos) and 'Postup' in action and 'Postup' in my_last_action and my_last_pos != my_pos:
         if 'bug_20' not in bug_list:
             bug_list.append('bug_20')
+
+2.Mini_Chinese_Ghost_Story: 
+File name:  gbgallery\Mini_Chinese_Ghost_Story\role.py
+In class "Role", users can access the specific implementation  of bug oracles.
+For example in the following image:
+We check bug_5  if the point, out_atk and temp_damege, since these 3 values has a limitation of value scope. if the values are out of limitation, it causes the game to behave abnormally, aka, a bug.
+See more examples in the source file.
+
+    
