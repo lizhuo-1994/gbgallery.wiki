@@ -7,21 +7,21 @@ The download link of packaged Anaconda environment is : [Benchmark_env.zip](http
 We provide details of how we construct the bug database and GBGallery as follow:
 
 
-1.The subject bugs and details. [Failure_list](https://docs.google.com/spreadsheets/d/1bVIhoc6C4unyrLDZxD54yJaIwrcF1nJHg4wNxGPwj40/edit?usp=sharing)
+* 1.The subject bugs and details. [Failure_list](https://docs.google.com/spreadsheets/d/1bVIhoc6C4unyrLDZxD54yJaIwrcF1nJHg4wNxGPwj40/edit?usp=sharing)
 
-2.Bugs & Built-in oracles. 
+* 2.Bugs & Built-in oracles. 
 
-3.State representations.
+* 3.State representations.
 
-4.A run-time example of GBGallery
+* 4.A run-time example of GBGallery
 
 We have provided documents for GBGallery:
 
-1.Environment setup.
+* 1.Environment setup.
 
-2.Subject games and execution:
+* 2.Subject games and execution:
 
-a.FeverBasketball.
+  FeverBasketball.
 
 If you have any questions, please contact to me:
     official e-mail:
